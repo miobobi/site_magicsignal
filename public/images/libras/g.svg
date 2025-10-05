@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <rect width="120" height="120" rx="12" fill="#120628"/>
+  <g transform="translate(8,6)">
+    <circle cx="52" cy="46" r="34" fill="#1d0636" stroke="#7c3aed" stroke-width="2"/>
+    <!-- stylized hand lines (abstract) -->
+    <path d="M40 44 C44 30 58 30 62 44 L62 68 C58 80 44 80 40 68 Z" fill="#d6c7ff"/>
+    <path d="M34 36 L38 24" stroke="#d6c7ff" stroke-width="3" stroke-linecap="round"/>
+    <path d="M70 36 L74 24" stroke="#d6c7ff" stroke-width="3" stroke-linecap="round"/>
+    <text x="52" y="100" font-size="18" text-anchor="middle" fill="#eae6ff" font-weight="700">G</text>
+  </g>
+</svg>

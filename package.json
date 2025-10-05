@@ -1,0 +1,12 @@
+{
+  "name": "magic-signal",
+  "version": "1.0.0",
+  "description": "Site promocional do jogo Magic Signal - aprendizado de Libras",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
